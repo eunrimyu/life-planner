@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENGR 221 | Task & Life Goal Planner</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Task & Life Goal Planner</h1>
+      <p class="subtitle">ENGR 221 — Interactive Calendar & Goal Tree (3-CSV + BST / HashTable / Tree)</p>
+    </div>
+    <div id="perf-badge" class="badge">Engine Ready</div>
+  </header>
+  <main class="container">
+    <section class="panel sidebar">
+      <h2>1. Add to my_planner.csv</h2>
+      <form id="insert-form">
+        <label>Title<input type="text" id="title" placeholder="e.g., Final Poster Rehearsal" required /></label>
+        <label>Category
+          <select id="category">
+            <option value="Academic">Academic</option>
+            <option value="Career">Career</option>
+            <option value="Personal">Personal</option>
+          </select>
+        </label>
+        <label>Due Date<input type="date" id="due_date" value="2026-12-09" required /></label>
+        <label>Parent Goal ID
+          <select id="parent_goal"><option value="ROOT">ROOT (Top-Level Goal)</option></select>
+        </label>
+        <button type="submit" class="btn-primary">Insert & Auto-Assign ID</button>
+      </form>
+      <hr />
+      <h2>2. Search Engine</h2>
+      <div class="search-box">
+        <input type="text" id="exact-id-input" placeholder="Exact ID (e.g., SFSU06, T01)" />
+        <button id="btn-id-search" class="btn-secondary">ID Lookup</button>
+      </div>
+      <div class="search-box">
+        <input type="text" id="keyword-input" placeholder="Keyword (e.g., ENGR, SFSU)" />
+        <button id="btn-kw-search" class="btn-secondary">Scan</button>
+      </div>
+    </section>
+    <section class="panel content">
+      <div class="tabs">
+        <button class="tab active" data-view="calendar">Calendar View (BST Traverse)</button>
+        <button class="tab" data-view="hierarchy">Goal Tree (Pre-Order)</button>
+        <button class="tab" data-view="archive">Completed Archive</button>
+        <button class="tab" data-view="search-results">Search Results</button>
+      </div>
+      <div id="calendar-wrapper">
+        <div class="cal-header">
+          <div class="cal-nav">
+            <button id="prev-month" class="nav-btn">&lt;</button>
+            <h3 id="cal-month-title">December 2026</h3>
+            <button id="next-month" class="nav-btn">&gt;</button>
+          </div>
+          <div class="cal-legend">
+            <span class="dot sfsu-dot"></span> SFSU Official (Locked)
+            <span class="dot task-dot"></span> My Planner
+            <button id="btn-show-all" class="btn-outline">Show All Dates</button>
+          </div>
+        </div>
+        <div class="cal-weekdays">
+          <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+        </div>
+        <div id="cal-grid" class="cal-grid"></div>
+      </div>
+      <div id="view-description" class="view-desc">Select a date on the calendar to inspect due items.</div>
+      <div id="task-list" class="task-list"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
