@@ -1,0 +1,11 @@
+task_id,title,category,due_date,parent_goal,status
+G03,final exam all a+,Academic,2026-11-18,ROOT,Todo
+T08,ENGR221 final project poster submit,Academic,2026-12-06,T06,Done
+T02,CSC 665 Gender Shades Presentation,Academic,2026-12-08,G01,Todo
+T03,ENGR 213 C File I/O Review,Academic,2026-12-10,G01,Todo
+T04,ENGR 221 Final Report (4+ Pages),Academic,2026-12-16,G01,Todo
+G01,Complete Fall 2026 Semester,Academic,2026-12-18,ROOT,Todo
+T06,ENGR221,Academic,2026-12-18,G03,Todo
+T07,CSC665,Academic,2026-12-18,G03,Todo
+T05,Update English CS Resume,Career,2026-12-20,G02,In Progress
+G02,Prepare US Tech Internship,Career,2027-02-01,ROOT,In Progress

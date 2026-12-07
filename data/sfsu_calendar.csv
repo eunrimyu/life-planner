@@ -1,0 +1,10 @@
+task_id,title,category,due_date,parent_goal,status
+SFSU01,SFSU Fall 2026 Instruction Begins,SFSU Academic,2026-08-24,ROOT,Done
+SFSU02,SFSU Labor Day Holiday (Campus Closed),SFSU Academic,2026-09-07,ROOT,Done
+SFSU03,SFSU Drop Deadline Without W,SFSU Academic,2026-09-14,ROOT,Done
+SFSU04,SFSU Veterans Day Holiday (Campus Closed),SFSU Academic,2026-11-11,ROOT,Done
+SFSU05,SFSU Fall Recess / Thanksgiving Break,SFSU Academic,2026-11-23,ROOT,Done
+SFSU06,SFSU Last Day of Fall Instruction,SFSU Academic,2026-12-11,ROOT,In Progress
+SFSU07,SFSU Final Examinations Period Begins,SFSU Academic,2026-12-12,ROOT,Todo
+SFSU08,SFSU Final Examinations Period Ends,SFSU Academic,2026-12-18,ROOT,Todo
+SFSU09,SFSU Fall 2026 Final Grades Due,SFSU Academic,2027-01-04,ROOT,Todo
